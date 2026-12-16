@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscribe Kalender 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fbfbfd;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --primary: #0071e3;
+      --primary-hover: #0077ed;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: rgba(0, 113, 227, 0.1);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    p.desc {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background: #f5f5f7;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #ececf0;
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 24px 0;
+    }
+
+    .url-box {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .url-input {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #f9f9fb;
+      font-size: 13px;
+      color: var(--muted);
+      font-family: monospace;
+      outline: none;
+    }
+
+    .btn-copy {
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .btn-copy:hover {
+      background: #f5f5f7;
+    }
+
+    .note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .ig-cta {
+      margin-top: 24px;
+      padding: 16px;
+      border-radius: 14px;
+      background: #f5f5f7;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .ig-cta a {
+      display: inline-block;
+      margin-top: 8px;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      padding: 6px 14px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .ig-cta a:hover {
+      background: #ececf0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Auto-Update Calendar</span>
+    <h1>Kalender Jadwal 2027</h1>
+    <p class="desc">
+      Subscribe sekali, semua jadwal otomatis masuk dan ter-update langsung di aplikasi kalender HP atau laptop kamu.
+    </p>
+
+    <div class="actions">
+      <a id="btn-apple" href="#" class="btn btn-primary">
+        Subscribe di Apple Calendar
+      </a>
+
+      <a id="btn-google" href="#" target="_blank" rel="noopener" class="btn btn-secondary">
+        Subscribe di Google Calendar
+      </a>
+
+      <a id="btn-outlook" href="#" target="_blank" rel="noopener" class="btn btn-secondary">
+        Subscribe di Outlook
+      </a>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="url-box">
+      <input id="ics-url" class="url-input" type="text" readonly />
+      <button id="btn-copy" class="btn-copy" type="button">Copy URL</button>
+    </div>
+
+    <p class="note">
+      Catatan: Google Calendar butuh waktu beberapa jam untuk sinkronisasi otomatis saat ada pembaruan jadwal.
+    </p>
+
+    <div class="ig-cta">
+      <p>Follow Instagram <strong>@samsulhanii</strong> dan klik link di bio untuk dapetin file .ics & petunjuk lengkapnya.</p>
+      <a href="https://instagram.com/samsulhanii" target="_blank" rel="noopener">
+        Follow @samsulhanii &rarr;
+      </a>
+    </div>
+  </main>
+
+  <script>
+    const ICS_FILENAME = "calendar.ics";
+    const CALENDAR_NAME = "Kalender Jadwal 2027";
+
+    const host = window.location.host;
+    const origin = window.location.origin;
+
+    const httpsUrl = `${origin}/${ICS_FILENAME}`;
+    const webcalUrl = `webcal://${host}/${ICS_FILENAME}`;
+
+    document.getElementById("btn-apple").href = webcalUrl;
+    document.getElementById("btn-google").href =
+      `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcalUrl)}`;
+    document.getElementById("btn-outlook").href =
+      `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(httpsUrl)}&name=${encodeURIComponent(CALENDAR_NAME)}`;
+
+    const urlInput = document.getElementById("ics-url");
+    urlInput.value = httpsUrl;
+
+    const copyBtn = document.getElementById("btn-copy");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(httpsUrl);
+        copyBtn.textContent = "Tersalin!";
+        setTimeout(() => (copyBtn.textContent = "Copy URL"), 2000);
+      } catch {
+        urlInput.select();
+        document.execCommand("copy");
+        copyBtn.textContent = "Tersalin!";
+        setTimeout(() => (copyBtn.textContent = "Copy URL"), 2000);
+      }
+    });
+  </script>
+</body>
+</html>
