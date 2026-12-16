@@ -1,0 +1,1485 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kalender Pajak Indonesia 2027//PMK 81-2024, PER-11-PJ-2025 & PER-
+ 8-PJ-2026//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kalender Pajak Indonesia 2027
+X-WR-TIMEZONE:Asia/Jakarta
+X-WR-CALDESC:Pengingat tenggat bayar, lapor pajak & upload Faktur Pajak Ora
+ ng Pribadi & Badan 2027 (PMK 81/2024, PER-11/PJ/2025, PER-8/PJ/2026, & SKB
+  3 Menteri 2027).
+BEGIN:VEVENT
+UID:20270104-nppn-open@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[PERIODE NPPN] Pemberitahuan Norma Penghitungan Penghasilan Neto (J
+ an-Mar 2027)
+DESCRIPTION:Periode penyampaian Pemberitahuan Penggunaan Norma Penghitungan
+  Penghasilan Neto (NPPN) Tahun Pajak 2027 dibuka (1 Januari - 31 Maret 202
+ 7).\n\nBerlaku bagi Wajib Pajak Orang Pribadi (omzet < Rp4\,8 M/tahun) yan
+ g memperoleh penghasilan rutin atau tambahan dari pekerjaan bebas dan kegi
+ atan keagenan\, termasuk:\n- Affiliate / KOL / Content Creator\n- Agen asu
+ ransi\, MLM\, agen produk (seperti Yakult\, dll.)\n- Dokter\, pengacara\, 
+ notaris\, akuntan\, konsultan\, artis\, dan pekerja bebas lainnya.\n\nBata
+ s akhir penyampaian pemberitahuan NPPN: 31 Maret 2027 (bersamaan dengan ba
+ tas SPT Tahunan PPh OP).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [PERIODE NPPN] Pemberitahuan Norma Penghitungan 
+ Penghasilan Neto (Jan-Mar 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [PERIODE NPPN] Pemberitahuan Norma Penghitungan 
+ Penghasilan Neto (Jan-Mar 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Desember 2026)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Desember 2026 (PMK 81/2024).\n\nCak
+ upan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh 
+ Pasal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pa
+ sal 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UM
+ KM 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pas
+ al 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan
+  OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Neger
+ i (JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 1
+ 4x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pa
+ jak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhi
+ ndar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Desember 2026)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Desember 2026)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Desember 2026)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Desember 2026 melalui Coretax (PMK 81
+ /2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unif
+ ikasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 2
+ 2)\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4
+ (2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP
+  yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pembay
+ aran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Desember 2026)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Desember 2026)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Desember 2026)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Desem
+ ber 2026 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PE
+ R-11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu 
+ upload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan be
+ rikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n
+ - Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh perse
+ tujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Fakt
+ ur Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak b
+ ergeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Desember 
+ 2026)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Desember 
+ 2026)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270202
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Desember 2026)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak D
+ esember 2026 (PMK 81/2024).\nPenyesuaian Libur: Tanggal normatif 31 Januar
+ i 2027 jatuh pada hari Minggu/tanggal merah/cuti bersama\, sehingga batas 
+ waktu berjalan hingga hari kerja berikutnya (1 Februari 2027).\n\nPenginga
+ t Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x24 jam (336 jam) 
+ dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak sudah diketahui
+ \, persiapkan saldo Deposit Pajak lebih awal agar terhindar dari kendala p
+ embayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Desember 2026
+ )
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Desember 2026
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Januari 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Januari 2027 (PMK 81/2024).\n\nCaku
+ pan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh P
+ asal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pas
+ al 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMK
+ M 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasa
+ l 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan 
+ OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri
+  (JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14
+ x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan paj
+ ak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhin
+ dar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Januari 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Januari 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Januari 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Januari 2027 melalui Coretax (PMK 81/
+ 2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifi
+ kasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22
+ )\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(
+ 2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP 
+ yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pembaya
+ ran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Januari 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Januari 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Januari 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Janua
+ ri 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER
+ -11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu u
+ pload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan ber
+ ikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n-
+  Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh perset
+ ujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktu
+ r Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak be
+ rgeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Januari 2
+ 027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Januari 2
+ 027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270302
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Januari 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak J
+ anuari 2027 (PMK 81/2024).\nPenyesuaian Libur: Tanggal normatif 28 Februar
+ i 2027 jatuh pada hari Minggu/tanggal merah/cuti bersama\, sehingga batas 
+ waktu berjalan hingga hari kerja berikutnya (1 Maret 2027).\n\nPengingat D
+ eposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x24 jam (336 jam) dan
+  dapat dibatalkan sebelum dibayar. Jika perkiraan pajak sudah diketahui\, 
+ persiapkan saldo Deposit Pajak lebih awal agar terhindar dari kendala pemb
+ ayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Januari 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Januari 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270315-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270317
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Februari 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Februari 2027 (PMK 81/2024).\n\nCak
+ upan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh 
+ Pasal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pa
+ sal 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UM
+ KM 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pas
+ al 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan
+  OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Neger
+ i (JLN)\nPenyesuaian Libur: Tanggal normatif 15 Maret 2027 jatuh pada hari
+  Minggu/tanggal merah/cuti bersama\, sehingga batas waktu berjalan hingga 
+ hari kerja berikutnya (16 Maret 2027).\n\nPengingat Deposit Pajak (PER-8/P
+ J/2026): Kode Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan seb
+ elum dibayar. Jika perkiraan pajak sudah diketahui\, persiapkan saldo Depo
+ sit Pajak lebih awal agar terhindar dari kendala pembayaran di hari terakh
+ ir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Februari 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Februari 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270320-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Februari 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Februari 2027 melalui Coretax (PMK 81
+ /2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unif
+ ikasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 2
+ 2)\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4
+ (2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP
+  yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pembay
+ aran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Februari 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Februari 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270320-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Februari 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Febru
+ ari 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PE
+ R-11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu 
+ upload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan be
+ rikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n
+ - Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh perse
+ tujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Fakt
+ ur Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak b
+ ergeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Februari 
+ 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Februari 
+ 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Februari 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak F
+ ebruari 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Ko
+ de Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibaya
+ r. Jika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak l
+ ebih awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Februari 2027
+ )
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Februari 2027
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-spt-tahunan-op@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:[TAHUNAN OP] Batas SPT Tahunan PPh OP\, Realisasi Dividen & NPPN
+DESCRIPTION:Batas akhir kewajiban tahunan Wajib Pajak Orang Pribadi (Tahun 
+ Pajak 2026) & NPPN 2027:\n\n1. Bayar PPh Pasal 29 (sebelum lapor) & Lapor 
+ SPT Tahunan PPh Orang Pribadi.\n2. Batas akhir Pemberitahuan Penggunaan No
+ rma Penghitungan Penghasilan Neto (NPPN) 2027 bagi WP OP pekerja bebas & k
+ eagenan (affiliate/KOL\, agen asuransi\, MLM\, agen produk seperti Yakult\
+ , dokter\, pengacara\, notaris\, artis\, dsb.).\n3. Batas pelaporan Lapora
+ n Realisasi Investasi Dividen (WP OP) untuk memanfaatkan fasilitas dividen
+  bebas pajak.\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing ber
+ laku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkir
+ aan pajak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar
+  terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [TAHUNAN OP] Batas SPT Tahunan PPh OP\, Realisas
+ i Dividen & NPPN
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [TAHUNAN OP] Batas SPT Tahunan PPh OP\, Realisas
+ i Dividen & NPPN
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Maret 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Maret 2027 (PMK 81/2024).\n\nCakupa
+ n utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh Pas
+ al 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pasal
+  4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMKM 
+ 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasal 
+ 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan OP
+  & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri (
+ JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x2
+ 4 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak
+  sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhinda
+ r dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Maret 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Maret 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Maret 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Maret 2027 melalui Coretax (PMK 81/20
+ 24).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifika
+ si (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22)\
+ n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(2)
+  setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP ya
+ ng telah menyetor dianggap sudah melapor sesuai tanggal validasi pembayara
+ n (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Maret 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Maret 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Maret 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Maret
+  2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER-1
+ 1/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu upl
+ oad Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan berik
+ utnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n- W
+ ajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh persetuj
+ uan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktur 
+ Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak berg
+ eser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Maret 202
+ 7)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Maret 202
+ 7)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Maret 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak M
+ aret 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode 
+ Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. 
+ Jika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak lebi
+ h awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Maret 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Maret 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-spt-tahunan-badan@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:[TAHUNAN BADAN] Batas SPT Tahunan PPh Badan & Realisasi Dividen
+DESCRIPTION:Batas akhir kewajiban tahunan Wajib Pajak Badan (Tahun Pajak Ja
+ nuari-Desember 2026):\n\n1. Bayar PPh Pasal 29 (sebelum lapor) & Lapor SPT
+  Tahunan PPh Badan.\n2. Batas pelaporan Laporan Realisasi Investasi Divide
+ n (WP Badan) bagi yang memanfaatkan fasilitas dividen bebas pajak.\n\nPeng
+ ingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x24 jam (336 j
+ am) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak sudah diket
+ ahui\, persiapkan saldo Deposit Pajak lebih awal agar terhindar dari kenda
+ la pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [TAHUNAN BADAN] Batas SPT Tahunan PPh Badan & Re
+ alisasi Dividen
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [TAHUNAN BADAN] Batas SPT Tahunan PPh Badan & Re
+ alisasi Dividen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270515-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:[BAYAR] Batas Setor PPh Masa (April 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak April 2027 (PMK 81/2024).\n\nCakupa
+ n utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh Pas
+ al 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pasal
+  4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMKM 
+ 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasal 
+ 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan OP
+  & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri (
+ JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x2
+ 4 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak
+  sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhinda
+ r dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (April 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (April 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:[LAPOR] Batas SPT Masa PPh (April 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak April 2027 melalui Coretax (PMK 81/20
+ 24).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifika
+ si (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22)\
+ n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(2)
+  setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP ya
+ ng telah menyetor dianggap sudah melapor sesuai tanggal validasi pembayara
+ n (NTPN)\, kecuali kondisi nihil tertentu.\nPenyesuaian Libur: Tanggal nor
+ matif 20 Mei 2027 jatuh pada hari Minggu/tanggal merah/cuti bersama\, sehi
+ ngga batas waktu berjalan hingga hari kerja berikutnya (21 Mei 2027).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (April 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (April 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (April 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak April
+  2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER-1
+ 1/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu upl
+ oad Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan berik
+ utnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n- W
+ ajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh persetuj
+ uan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktur 
+ Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak berg
+ eser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (April 202
+ 7)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (April 202
+ 7)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (April 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak A
+ pril 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode 
+ Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. 
+ Jika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak lebi
+ h awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (April 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (April 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Mei 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Mei 2027 (PMK 81/2024).\n\nCakupan 
+ utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh Pasal
+  23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pasal 4
+  ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMKM 0\
+ ,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasal 22
+  (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan OP &
+  Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri (JL
+ N)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x24 
+ jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak s
+ udah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhindar 
+ dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Mei 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Mei 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270622
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Mei 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Mei 2027 melalui Coretax (PMK 81/2024
+ ).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifikasi
+  (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22)\n\
+ nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(2) s
+ etor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP yang
+  telah menyetor dianggap sudah melapor sesuai tanggal validasi pembayaran 
+ (NTPN)\, kecuali kondisi nihil tertentu.\nPenyesuaian Libur: Tanggal norma
+ tif 20 Juni 2027 jatuh pada hari Minggu/tanggal merah/cuti bersama\, sehin
+ gga batas waktu berjalan hingga hari kerja berikutnya (21 Juni 2027).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Mei 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Mei 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Mei 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Mei 2
+ 027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER-11/
+ PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu uploa
+ d Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan berikut
+ nya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n- Waj
+ ib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh persetujua
+ n (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktur Pa
+ jak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak berges
+ er meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Mei 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Mei 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Mei 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak M
+ ei 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Bi
+ lling berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Ji
+ ka perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak lebih 
+ awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Mei 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Mei 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270715-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Juni 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Juni 2027 (PMK 81/2024).\n\nCakupan
+  utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh Pasa
+ l 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pasal 
+ 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMKM 0
+ \,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasal 2
+ 2 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan OP 
+ & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri (J
+ LN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x24
+  jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak 
+ sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhindar
+  dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Juni 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Juni 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270720-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Juni 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Juni 2027 melalui Coretax (PMK 81/202
+ 4).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifikas
+ i (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22)\n
+ \nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(2) 
+ setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP yan
+ g telah menyetor dianggap sudah melapor sesuai tanggal validasi pembayaran
+  (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Juni 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Juni 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270720-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Juni 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Juni 
+ 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER-11
+ /PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu uplo
+ ad Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan beriku
+ tnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n- Wa
+ jib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh persetuju
+ an (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktur P
+ ajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak berge
+ ser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Juni 2027
+ )
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Juni 2027
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270731-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Juni 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak J
+ uni 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode B
+ illing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. J
+ ika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak lebih
+  awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Juni 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Juni 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270815-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270817
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Juli 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Juli 2027 (PMK 81/2024).\n\nCakupan
+  utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh Pasa
+ l 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pasal 
+ 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMKM 0
+ \,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasal 2
+ 2 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan OP 
+ & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri (J
+ LN)\nPenyesuaian Libur: Tanggal normatif 15 Agustus 2027 jatuh pada hari M
+ inggu/tanggal merah/cuti bersama\, sehingga batas waktu berjalan hingga ha
+ ri kerja berikutnya (16 Agustus 2027).\n\nPengingat Deposit Pajak (PER-8/P
+ J/2026): Kode Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan seb
+ elum dibayar. Jika perkiraan pajak sudah diketahui\, persiapkan saldo Depo
+ sit Pajak lebih awal agar terhindar dari kendala pembayaran di hari terakh
+ ir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Juli 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Juli 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270820-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Juli 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Juli 2027 melalui Coretax (PMK 81/202
+ 4).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifikas
+ i (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22)\n
+ \nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(2) 
+ setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP yan
+ g telah menyetor dianggap sudah melapor sesuai tanggal validasi pembayaran
+  (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Juli 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Juli 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270820-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Juli 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Juli 
+ 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER-11
+ /PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu uplo
+ ad Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan beriku
+ tnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n- Wa
+ jib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh persetuju
+ an (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktur P
+ ajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak berge
+ ser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Juli 2027
+ )
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Juli 2027
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Juli 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak J
+ uli 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode B
+ illing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. J
+ ika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak lebih
+  awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Juli 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Juli 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Agustus 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Agustus 2027 (PMK 81/2024).\n\nCaku
+ pan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh P
+ asal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pas
+ al 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMK
+ M 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasa
+ l 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan 
+ OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri
+  (JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14
+ x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan paj
+ ak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhin
+ dar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Agustus 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Agustus 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270920-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Agustus 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Agustus 2027 melalui Coretax (PMK 81/
+ 2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifi
+ kasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22
+ )\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(
+ 2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP 
+ yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pembaya
+ ran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Agustus 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Agustus 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270920-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Agustus 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Agust
+ us 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER
+ -11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu u
+ pload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan ber
+ ikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n-
+  Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh perset
+ ujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktu
+ r Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak be
+ rgeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Agustus 2
+ 027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Agustus 2
+ 027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Agustus 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak A
+ gustus 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kod
+ e Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar
+ . Jika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak le
+ bih awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Agustus 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Agustus 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:[BAYAR] Batas Setor PPh Masa (September 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak September 2027 (PMK 81/2024).\n\nCa
+ kupan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh
+  Pasal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh P
+ asal 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final U
+ MKM 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pa
+ sal 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulana
+ n OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Nege
+ ri (JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 
+ 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan p
+ ajak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terh
+ indar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (September 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (September 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271020-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:[LAPOR] Batas SPT Masa PPh (September 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak September 2027 melalui Coretax (PMK 8
+ 1/2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Uni
+ fikasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 
+ 22)\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 
+ 4(2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, W
+ P yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pemba
+ yaran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (September 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (September 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271020-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (September 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Septe
+ mber 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & P
+ ER-11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu
+  upload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan b
+ erikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\
+ n- Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh pers
+ etujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Fak
+ tur Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak 
+ bergeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (September
+  2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (September
+  2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271102
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (September 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak S
+ eptember 2027 (PMK 81/2024).\nPenyesuaian Libur: Tanggal normatif 31 Oktob
+ er 2027 jatuh pada hari Minggu/tanggal merah/cuti bersama\, sehingga batas
+  waktu berjalan hingga hari kerja berikutnya (1 November 2027).\n\nPenging
+ at Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14x24 jam (336 jam)
+  dan dapat dibatalkan sebelum dibayar. Jika perkiraan pajak sudah diketahu
+ i\, persiapkan saldo Deposit Pajak lebih awal agar terhindar dari kendala 
+ pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (September 202
+ 7)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (September 202
+ 7)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271115-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:[BAYAR] Batas Setor PPh Masa (Oktober 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak Oktober 2027 (PMK 81/2024).\n\nCaku
+ pan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh P
+ asal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pas
+ al 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UMK
+ M 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pasa
+ l 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan 
+ OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Negeri
+  (JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 14
+ x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan paj
+ ak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhin
+ dar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (Oktober 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (Oktober 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271120-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:[LAPOR] Batas SPT Masa PPh (Oktober 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak Oktober 2027 melalui Coretax (PMK 81/
+ 2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unifi
+ kasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 22
+ )\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4(
+ 2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP 
+ yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pembaya
+ ran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (Oktober 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (Oktober 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271120-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (Oktober 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Oktob
+ er 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PER
+ -11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu u
+ pload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan ber
+ ikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n-
+  Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh perset
+ ujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Faktu
+ r Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak be
+ rgeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (Oktober 2
+ 027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (Oktober 2
+ 027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271130-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (Oktober 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak O
+ ktober 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kod
+ e Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar
+ . Jika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak le
+ bih awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (Oktober 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (Oktober 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271215-bayar-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:[BAYAR] Batas Setor PPh Masa (November 2027)
+DESCRIPTION:Jatuh tempo penyetoran pajak bulanan Orang Pribadi & Badan (Non
+ -Instansi Pemerintah) untuk Masa Pajak November 2027 (PMK 81/2024).\n\nCak
+ upan utama:\n- PPh Pasal 21/26 (gaji\, upah\, honorarium\, komisi)\n- PPh 
+ Pasal 23/26 (jasa\, royalti\, bunga\, hadiah\, dividen terutang)\n- PPh Pa
+ sal 4 ayat (2) Final (sewa tanah/bangunan\, jasa konstruksi\, PPh Final UM
+ KM 0\,5%\, dividen OP yang tidak diinvestasikan)\n- PPh Pasal 15 & PPh Pas
+ al 22 (badan usaha non-pemerintah)\n- PPh Pasal 25 (angsuran pajak bulanan
+  OP & Badan)\n- PPN Kegiatan Membangun Sendiri (KMS) & PPN Jasa Luar Neger
+ i (JLN)\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Kode Billing berlaku 1
+ 4x24 jam (336 jam) dan dapat dibatalkan sebelum dibayar. Jika perkiraan pa
+ jak sudah diketahui\, persiapkan saldo Deposit Pajak lebih awal agar terhi
+ ndar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR] Batas Setor PPh Masa (November 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR] Batas Setor PPh Masa (November 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271220-lapor-pph@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:[LAPOR] Batas SPT Masa PPh (November 2027)
+DESCRIPTION:Batas akhir pelaporan SPT Masa PPh Orang Pribadi & Badan (Non-I
+ nstansi Pemerintah) untuk Masa Pajak November 2027 melalui Coretax (PMK 81
+ /2024).\n\nCakupan utama:\n- SPT Masa PPh Pasal 21/26\n- SPT Masa PPh Unif
+ ikasi (PPh Pasal 23/26\, PPh Pasal 4(2) Final\, PPh Pasal 15\, PPh Pasal 2
+ 2)\n\nCatatan: Untuk PPh Pasal 25\, PPh Final UMKM 0\,5%\, dan PPh Pasal 4
+ (2) setor sendiri (mis. pemilik properti menyetor sendiri pajak sewa)\, WP
+  yang telah menyetor dianggap sudah melapor sesuai tanggal validasi pembay
+ aran (NTPN)\, kecuali kondisi nihil tertentu.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [LAPOR] Batas SPT Masa PPh (November 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [LAPOR] Batas SPT Masa PPh (November 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271220-upload-fp@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:[UPLOAD FP] Batas Upload Faktur Pajak (November 2027)
+DESCRIPTION:Batas akhir unggah (upload) Faktur Pajak untuk Masa Pajak Novem
+ ber 2027 guna memperoleh persetujuan DJP melalui Coretax (PMK 81/2024 & PE
+ R-11/PJ/2025).\n\nKetentuan utama:\n- Sesuai PER-11/PJ/2025\, batas waktu 
+ upload Faktur Pajak diperpanjang menjadi paling lambat tanggal 20 bulan be
+ rikutnya setelah tanggal pembuatan Faktur Pajak (sebelumnya tanggal 15).\n
+ - Wajib bagi Pengusaha Kena Pajak (PKP) agar Faktur Pajak memperoleh perse
+ tujuan (approval) DJP dan dapat dikreditkan.\n- Catatan: Batas upload Fakt
+ ur Pajak secara elektronik di Coretax tetap jatuh pada tanggal 20 (tidak b
+ ergeser meski bertepatan dengan hari libur).
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [UPLOAD FP] Batas Upload Faktur Pajak (November 
+ 2027)
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [UPLOAD FP] Batas Upload Faktur Pajak (November 
+ 2027)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271231-ppn@kalenderpajak2027
+DTSTAMP:20261216T022200Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:[BAYAR & LAPOR] Batas PPN & PPnBM (November 2027)
+DESCRIPTION:Batas akhir penyetoran kurang bayar (sebelum lapor) dan pelapor
+ an SPT Masa PPN & PPnBM bagi Pengusaha Kena Pajak (PKP) untuk Masa Pajak N
+ ovember 2027 (PMK 81/2024).\n\nPengingat Deposit Pajak (PER-8/PJ/2026): Ko
+ de Billing berlaku 14x24 jam (336 jam) dan dapat dibatalkan sebelum dibaya
+ r. Jika perkiraan pajak sudah diketahui\, persiapkan saldo Deposit Pajak l
+ ebih awal agar terhindar dari kendala pembayaran di hari terakhir.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-3: [BAYAR & LAPOR] Batas PPN & PPnBM (November 2027
+ )
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pengingat H-1: [BAYAR & LAPOR] Batas PPN & PPnBM (November 2027
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
